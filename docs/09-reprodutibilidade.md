@@ -22,8 +22,9 @@ pacotes de análise têm versão fixada em `container/requisitos.txt`.
 
 **O que a fixação não cobre.** A imagem-base é referida por etiqueta (`python:3.13-slim-bookworm`),
 que pode ser republicada, e as dependências transitivas dos oito pacotes não são travadas. Uma
-imagem construída em outra data pode diferir da usada aqui. As versões de fato usadas em cada
-execução ficam registradas em `logs/`.
+imagem construída em outra data pode diferir da usada aqui — em 05/12/2026 diferiu na versão de
+correção do Python, sem efeito nos números (§4). As versões de fato usadas em cada execução ficam
+registradas em `logs/`.
 
 **Podman sem privilégio de root.** O usuário do hospedeiro é remapeado para a raiz dentro do
 contêiner; pedir `--user <uid>:<gid>` criaria um processo que não é dono de nada no volume. O
@@ -69,11 +70,16 @@ substituído e contado; remontagem que não confere **para a execução**.
   últimas casas de um número é ponto flutuante de outra máquina ou de outra imagem; diferença maior
   merece ser reportada.
 
+  **Uma exceção conhecida.** O notebook grava, nos metadados, a versão do Python do kernel. Se a
+  imagem-base tiver sido republicada desde 02/09/2026, o `git status` mostra o notebook como
+  modificado por causa dessa única linha (`"version": "3.13.15"` virou `"3.13.18"` no teste de
+  05/12/2026). As saídas das células são as mesmas; tabelas e figuras não mudam.
+
 ## 4. Determinismo — o que foi de fato conferido
 
 A única fonte de aleatoriedade é o bootstrap, governado por `projeto.semente` em
 [`config/parametros.yml`](../config/parametros.yml) (2.000 réplicas, reamostragem de operadoras
-inteiras, cortes recalculados em cada réplica). Evidência, toda de 04/12/2026, nesta máquina:
+inteiras, cortes recalculados em cada réplica). Evidência, de 04 e 05/12/2026, nesta máquina:
 
 - **Duas execuções seguidas** das etapas de análise (`i2`, `i3`, `i4`, `publicar-tabelas`): as 43
   saídas — tabelas, figuras, tabelas do painel e o notebook — saíram byte a byte idênticas.
@@ -87,6 +93,14 @@ inteiras, cortes recalculados em cada réplica). Evidência, toda de 04/12/2026,
   aplicadas: a verificação inicial passa e a restauração remonta os 132 arquivos a partir do
   snapshot versionado, com hash conferido. `./tarefa tudo` rodou do zero até o fim (código de saída 0, 39 min) e as
   43 saídas saíram byte a byte idênticas às publicadas.
+- **Imagem reconstruída em outra data.** Em 05/12/2026, clone novo e imagem construída do zero
+  sobre a imagem-base do dia — Python 3.13.18, contra 3.13.15 da imagem original; os oito pacotes
+  nas versões fixadas. `./tarefa tudo` terminou com código de saída 0 e as 42 tabelas e figuras
+  saíram byte a byte idênticas às publicadas. A única diferença foi a linha de metadado do
+  notebook descrita em §3.
+- **Clone pela rede, sem credencial.** Na mesma data, o repositório publicado foi clonado sem
+  nenhuma autenticação: mesma árvore de arquivos, e a restauração remontou os 132 arquivos brutos
+  com o SHA-256 conferido.
 
 ## 5. Tempo e memória
 
@@ -111,7 +125,8 @@ Medidos na execução completa de 04/12/2026 (`logs/`), numa máquina de 14 núc
 **Sobre esses tempos.** Em 02/09/2026, na mesma máquina, as etapas que não mudaram desde então
 rodaram de três a dez vezes mais rápido (`integrar` em 10 s, por exemplo), e a cadeia de então
 levou menos de oito minutos. A causa da diferença de velocidade da máquina entre as duas datas não
-foi investigada; os números acima são os de hoje, sem ajuste.
+foi investigada; os números acima são os de 04/12, sem ajuste. Em 05/12/2026 a cadeia inteira
+levou 19 minutos.
 
 **Memória.** A etapa mais pesada é `conformar`. A primeira versão lia cada fonte inteira antes de
 gravar e chegava a **12,5 GB**; a atual processa um arquivo por vez e fica em cerca de **3 GB**
@@ -135,7 +150,9 @@ recusa rodar sobre um snapshot já congelado sem a opção explícita. Uma lacun
   `./tarefa teste-ambiente --titulo "..." --descricao "..."` num segundo computador, e versionar o
   relatório de `relatorios/ambiente/`, é a pendência aberta.
 - **Docker**, como dito em §1.
-- **Reconstrução da imagem em outra data**, pelo que §1 explica.
+- **Dependências transitivas diferentes.** A reconstrução da imagem em outra data foi testada uma
+  vez (§4) e não mudou nenhum número, mas as dependências transitivas continuam sem trava: outra
+  data pode trazer outra combinação.
 - **A coleta ao vivo** não foi repetida depois de 02/09/2026.
 
 ## 8. O que uma divergência pode significar
