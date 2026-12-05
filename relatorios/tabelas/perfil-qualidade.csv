@@ -1,0 +1,82 @@
+tabela,coluna,linhas,nulos,cobertura_pct,distintos,tipo,minimo,mediana,maximo
+ressarcimento.atendimentos,COMPETENCIA,10507502,0,100.0,293,object,,,
+ressarcimento.atendimentos,ABI,10507502,0,100.0,106,object,,,
+ressarcimento.atendimentos,NUM_ATENDIMENTO,10507502,0,100.0,10507502,object,,,
+ressarcimento.atendimentos,TIPO_ATENDIMENTO,10507502,2680,99.97,2,object,,,
+ressarcimento.atendimentos,REGISTRO_OPERADORA,10507502,0,100.0,1739,object,,,
+ressarcimento.atendimentos,RAZAO_SOCIAL,10507502,0,100.0,1736,object,,,
+ressarcimento.atendimentos,MODALIDADE_OPERADORA,10507502,0,100.0,8,object,,,
+ressarcimento.atendimentos,SITUACAO_OPERADORA,10507502,0,100.0,2,object,,,
+ressarcimento.atendimentos,CD_CNES,10507502,0,100.0,17545,object,,,
+ressarcimento.atendimentos,STATUS_ANALISE_ATENDIMENTO,10507502,0,100.0,9,object,,,
+ressarcimento.atendimentos,VALOR_ATENDIMENTO,10507502,0,100.0,678644,float64,0.0,682.96,433346.01
+ressarcimento.atendimentos,VALOR_COBRADO,10507502,2785982,73.49,598580,float64,0.01,648.83,331254.78
+ressarcimento.atendimentos,GRU_EMITIDA,10507502,0,100.0,2,object,,,
+ressarcimento.atendimentos,NUMERO_GRU,10507502,2785982,73.49,148468,object,,,
+ressarcimento.atendimentos,SITUACAO_GRU,10507502,2614347,75.12,5,object,,,
+ressarcimento.atendimentos,VALOR_ORIGINAL_GRU,10507502,2785982,73.49,134782,float64,0.01,577075.72,40312637.49
+ressarcimento.atendimentos,VALOR_ATUALIZADO_GRU,10507502,9415136,10.4,17147,float64,4.75,2196593.07,51420812.86
+ressarcimento.atendimentos,DATA_EMISSAO_GRU,10507502,2785982,73.49,4015,datetime64[ns],2001-09-24 00:00:00,,2026-07-31 00:00:00
+ressarcimento.atendimentos,DATA_VENCIMENTO_GRU,10507502,2785982,73.49,3679,datetime64[ns],2001-11-14 00:00:00,,2026-08-19 00:00:00
+ressarcimento.atendimentos,DATA_PAGAMENTO_GRU,10507502,6645028,36.76,4776,datetime64[ns],2001-10-24 00:00:00,,2026-07-31 00:00:00
+ressarcimento.atendimentos,DATA_DIVIDA_ATIVA,10507502,9311060,11.39,1959,datetime64[ns],2005-04-15 00:00:00,,2026-07-24 00:00:00
+ressarcimento.atendimentos,STATUS_PARCELAMENTO,10507502,8606329,18.09,8,object,,,
+ressarcimento.atendimentos,DATA_ATUALIZACAO_ARQUIVO,10507502,0,100.0,3,datetime64[ns],2016-12-06 00:00:00,,2026-08-02 00:00:00
+ressarcimento.atendimentos,_arquivo_origem,10507502,0,100.0,25,object,,,
+ressarcimento.atendimentos,ano_competencia,10507502,0,100.0,25,object,,,
+ressarcimento.gru,NUMERO_GRU,148468,0,100.0,148468,object,,,
+ressarcimento.gru,REGISTRO_OPERADORA,148468,0,100.0,1660,object,,,
+ressarcimento.gru,COMPETENCIA,148468,0,100.0,290,object,,,
+ressarcimento.gru,SITUACAO_GRU,148468,0,100.0,5,object,,,
+ressarcimento.gru,VALOR_ORIGINAL_GRU,148468,0,100.0,134782,float64,0.01,10823.11,40312637.49
+ressarcimento.gru,VALOR_ATUALIZADO_GRU,148468,130996,11.77,17147,float64,4.75,23599.41,51420812.86
+ressarcimento.gru,DATA_EMISSAO_GRU,148468,0,100.0,4015,datetime64[ns],2001-09-24 00:00:00,,2026-07-31 00:00:00
+ressarcimento.gru,DATA_VENCIMENTO_GRU,148468,0,100.0,3679,datetime64[ns],2001-11-14 00:00:00,,2026-08-19 00:00:00
+ressarcimento.gru,DATA_PAGAMENTO_GRU,148468,51073,65.6,4776,datetime64[ns],2001-10-24 00:00:00,,2026-07-31 00:00:00
+ressarcimento.gru,DATA_DIVIDA_ATIVA,148468,135945,8.43,1959,datetime64[ns],2005-04-15 00:00:00,,2026-07-24 00:00:00
+ressarcimento.gru,STATUS_PARCELAMENTO,148468,120049,19.14,8,object,,,
+ressarcimento.gru,GRU_EMITIDA,148468,0,100.0,1,object,,,
+diops.demonstracoes,DATA,29865300,0,100.0,43,datetime64[ns],2015-01-01 00:00:00,,2025-10-01 00:00:00
+diops.demonstracoes,REG_ANS,29865300,0,100.0,1580,object,,,
+diops.demonstracoes,CD_CONTA_CONTABIL,29865300,0,100.0,10064,object,,,
+diops.demonstracoes,DESCRICAO,29865300,0,100.0,2937,object,,,
+diops.demonstracoes,VL_SALDO_FINAL,29865300,0,100.0,8257374,float64,-14240046522.57,16620.83,43344193798.95
+diops.demonstracoes,ano,29865300,0,100.0,11,int64,2015.0,2021.0,2025.0
+diops.demonstracoes,trimestre,29865300,0,100.0,4,int64,1.0,3.0,4.0
+diops.demonstracoes,VL_SALDO_INICIAL,29865300,16484079,44.81,3110346,float64,-14240037683.95,0.0,32876409946.16
+iep.indice,COMPETENCIA,227406,0,100.0,141,object,,,
+iep.indice,CODIGO_OPERADORA,227406,0,100.0,1690,object,,,
+iep.indice,RAZAO_SOCIAL,227406,0,100.0,4116,object,,,
+iep.indice,SITUACAO_OPERADORA,227406,0,100.0,8,object,,,
+iep.indice,VALOR_PAGO_ACUMULADO,227406,0,100.0,36324,float64,0.0,23656.62,573659923.09
+iep.indice,VALOR_PARCELADO_ACUMULADO,227406,0,100.0,8694,float64,0.0,0.0,232989567.82
+iep.indice,VALOR_COBRADO_ACUMULADO,227406,0,100.0,54318,float64,0.0,377315.94,1113206278.5
+iep.indice,INDICE_ADIMPLENCIA,227406,17,99.99,9006,float64,0.0,0.6606000000000001,1.0
+iep.indice,_arquivo_origem,227406,0,100.0,85,object,,,
+iep.indice,VALOR_PAGO_ACUMULADO_5ANOS,227406,128243,43.61,27469,float64,0.0,684.28,434545490.02
+iep.indice,VALOR_PARCELADO_ACUMULADO_5ANOS,227406,128243,43.61,6787,float64,0.0,0.0,104088971.9
+iep.indice,VALOR_COBRADO_ACUMULADO_5ANOS,227406,128243,43.61,35719,float64,0.0,140372.39,759371197.84
+iep.indice,INDICE_ADIMPLENCIA_5ANOS,227406,154170,32.2,6329,float64,0.0,0.8828,1.0
+iep.indice,DT_ATUALIZACAO,227406,128243,43.61,60,datetime64[ns],2021-09-05 00:00:00,,2026-08-05 00:00:00
+cadastro.ativas,REGISTRO_OPERADORA,1115,0,100.0,1115,object,,,
+cadastro.ativas,CNPJ,1115,0,100.0,1115,object,,,
+cadastro.ativas,RAZAO_SOCIAL,1115,0,100.0,1113,object,,,
+cadastro.ativas,NOME_FANTASIA,1115,155,86.1,950,object,,,
+cadastro.ativas,MODALIDADE,1115,1,99.91,8,object,,,
+cadastro.ativas,CIDADE,1115,0,100.0,338,object,,,
+cadastro.ativas,UF,1115,0,100.0,27,object,,,
+cadastro.ativas,REGIAO_DE_COMERCIALIZACAO,1115,54,95.16,6,object,,,
+cadastro.ativas,DATA_REGISTRO_ANS,1115,0,100.0,440,datetime64[ns],1998-12-16 00:00:00,,2026-08-10 00:00:00
+cadastro.ativas,situacao,1115,0,100.0,1,object,,,
+cadastro.canceladas,REGISTRO_OPERADORA,3067,0,100.0,3067,object,,,
+cadastro.canceladas,CNPJ,3067,0,100.0,3027,object,,,
+cadastro.canceladas,RAZAO_SOCIAL,3067,0,100.0,3058,object,,,
+cadastro.canceladas,NOME_FANTASIA,3067,457,85.1,2491,object,,,
+cadastro.canceladas,MODALIDADE,3067,0,100.0,10,object,,,
+cadastro.canceladas,CIDADE,3067,0,100.0,537,object,,,
+cadastro.canceladas,UF,3067,0,100.0,27,object,,,
+cadastro.canceladas,REGIAO_DE_COMERCIALIZACAO,3067,1607,47.6,6,object,,,
+cadastro.canceladas,DATA_REGISTRO_ANS,3067,0,100.0,697,datetime64[ns],1998-11-26 00:00:00,,2025-10-28 00:00:00
+cadastro.canceladas,DATA_DESCREDENCIAMENTO,3067,0,100.0,1137,datetime64[ns],1999-09-20 00:00:00,,2026-06-30 00:00:00
+cadastro.canceladas,MOTIVO_DO_DESCREDENCIAMENTO,3067,0,100.0,21,object,,,
+cadastro.canceladas,situacao,3067,0,100.0,1,object,,,
