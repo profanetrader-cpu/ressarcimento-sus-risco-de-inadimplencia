@@ -1,0 +1,7 @@
+criterio_medido,criterio_fixado,terco_fixado,n_total,massa_suficiente,q1_pct,q5_pct,razao_q5_q1
+carga,valor_absoluto,baixo,1136,True,3.52,24.56,6.97
+carga,valor_absoluto,medio,1136,True,4.41,35.09,7.96
+carga,valor_absoluto,alto,1136,True,18.06,42.11,2.33
+valor_absoluto,carga,baixo,1136,True,6.61,16.67,2.52
+valor_absoluto,carga,medio,1136,True,9.25,21.05,2.28
+valor_absoluto,carga,alto,1136,True,25.11,37.28,1.48

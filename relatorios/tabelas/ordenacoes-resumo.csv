@@ -1,0 +1,4 @@
+criterio,razao_q5_q1,auc,ks,pct_dos_casos_no_topo,pct_do_cobrado_no_topo,pct_do_nao_pago_no_topo,pct_do_em_aberto_no_topo,em_aberto_sobre_cobrado_q1_pct,em_aberto_sobre_cobrado_q5_pct,nao_pago_sobre_cobrado_q1_pct,nao_pago_sobre_cobrado_q5_pct
+carga,5.698,0.6981,0.311,40.1,24.89,40.56,50.36,2.46,59.07,6.89,82.15
+valor_absoluto,2.676,0.6254,0.1973,31.1,81.83,86.39,90.6,10.09,32.33,24.04,53.23
+porte,1.047,0.4882,0.0682,21.93,76.24,75.66,82.1,23.19,31.45,52.87,50.04

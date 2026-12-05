@@ -1,0 +1,52 @@
+{
+ "cobertura_diops_no_painel": 1.0,
+ "n_operadora_anos": 3408,
+ "margem_operacional": {
+  "correlacao_com_log_carga": -0.0923,
+  "razao_q5_q1_do_proprio_controle": 0.53,
+  "razao_carga_dentro_de_cada_terco": [
+   {
+    "controle": "margem_operacional",
+    "terco": "baixa",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 5.12
+   },
+   {
+    "controle": "margem_operacional",
+    "terco": "media",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 3.72
+   },
+   {
+    "controle": "margem_operacional",
+    "terco": "alta",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 7.25
+   }
+  ]
+ },
+ "endividamento": {
+  "correlacao_com_log_carga": 0.1541,
+  "razao_q5_q1_do_proprio_controle": 3.72,
+  "razao_carga_dentro_de_cada_terco": [
+   {
+    "controle": "endividamento",
+    "terco": "baixa",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 9.24
+   },
+   {
+    "controle": "endividamento",
+    "terco": "media",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 2.72
+   },
+   {
+    "controle": "endividamento",
+    "terco": "alta",
+    "n": 1136,
+    "razao_carga_dentro_do_terco": 4.56
+   }
+  ]
+ }
+}
