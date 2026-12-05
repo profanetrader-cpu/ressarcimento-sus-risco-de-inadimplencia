@@ -1,0 +1,4 @@
+faixa_porte,n_total,massa_suficiente,c1_pct,c5_pct,razao,sinal_invertido,razao_ic_baixo,razao_ic_alto,n_c1_cortes_globais,n_c5_cortes_globais,razao_cortes_globais
+porte_baixo,1136,True,7.02,38.77,5.52,False,3.13,10.45,218,409,4.6
+porte_medio,1136,True,5.26,33.92,6.44,False,3.26,17.4,218,188,8.12
+porte_alto,1136,True,6.14,34.8,5.67,False,2.6,16.53,246,85,7.07

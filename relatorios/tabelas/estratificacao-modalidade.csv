@@ -1,0 +1,6 @@
+MODALIDADE_OPERADORA,n_total,massa_suficiente,c1_pct,c5_pct,razao,sinal_invertido,razao_ic_baixo,razao_ic_alto,n_c1_cortes_globais,n_c5_cortes_globais,razao_cortes_globais
+Autogestão,576,True,0.0,10.43,,False,,,205.0,62.0,6.61
+Cooperativa Médica,1390,True,11.87,20.5,1.73,False,0.93,3.19,252.0,113.0,2.15
+Filantropia,211,False,,,,,,,,,
+Medicina De Grupo,1186,True,7.56,43.46,5.75,False,3.49,14.0,154.0,451.0,5.66
+Seguradora Especializada Em Saúde,45,False,,,,,,,,,

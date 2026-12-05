@@ -1,0 +1,7 @@
+criterio,valor_medido,limiar,passou,detalhe
+gradiente >= 2.0 (carga_coorte_inteira),5.697674418604652,2.0,True,
+limite inferior do IC >= 1.5 (carga_coorte_inteira),3.886049743516753,1.5,True,
+gradiente >= 2.0 (carga_sobreviventes),3.64,2.0,True,
+limite inferior do IC >= 1.5 (carga_sobreviventes),2.134961884961885,1.5,True,
+razão observado/ruído da carga > a do porte,7.033731044662707,1.648618612628918,True,
+nenhuma inversão de sinal em estrato com massa suficiente,0.0,0.0,True,11 estratos testados: 3 de 5 em modalidade; 3 de 3 em porte; 5 de 27 em UF

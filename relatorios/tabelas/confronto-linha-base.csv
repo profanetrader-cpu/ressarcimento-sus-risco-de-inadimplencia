@@ -1,0 +1,5 @@
+quantidade,medido,linha_de_base,diferenca_absoluta,diferenca_pct
+"C1 (%), coorte inteira",6.305,6.3,0.005,0.08
+"C5 (%), coorte inteira",35.9238,35.8,0.1238,0.35
+"Razão C5/C1, coorte inteira",5.6977,5.67,0.0277,0.49
+"Razão C5/C1, sobreviventes 2025",3.64,3.73,-0.09,-2.41
