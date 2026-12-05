@@ -1,0 +1,13 @@
+criterio,corte_entre,percentil,valor
+carga,1º e 2º quintil,20,0.0018845567010794242
+carga,2º e 3º quintil,40,0.0038468985119951954
+carga,3º e 4º quintil,60,0.0062634996167441155
+carga,4º e 5º quintil,80,0.011875747811748813
+valor_absoluto,1º e 2º quintil,20,52535.92200000001
+valor_absoluto,2º e 3º quintil,40,163729.15600000005
+valor_absoluto,3º e 4º quintil,60,368502.994
+valor_absoluto,4º e 5º quintil,80,921088.712
+porte,1º e 2º quintil,20,12415575.296000002
+porte,2º e 3º quintil,40,33614322.438
+porte,3º e 4º quintil,60,67328792.36600001
+porte,4º e 5º quintil,80,173174733.692

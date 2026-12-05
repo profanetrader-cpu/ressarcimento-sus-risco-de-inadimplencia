@@ -1,0 +1,27 @@
+# Contrato do painel-maduro (I2/G3, ADR-005) — grão operadora × ano, janela fixada em
+# config/parametros.yml (janelas.painel_maduro). Arquivo de referência:
+# dados/processados/3-analitico/painel-maduro/painel-maduro-com-carga.parquet
+grao: "operadora × ano de competência"
+janela_de: config/parametros.yml#janelas.painel_maduro
+chave: [REGISTRO_OPERADORA, ano]
+colunas_obrigatorias:
+  - REGISTRO_OPERADORA      # 6 dígitos, normalizado (ADR-004)
+  - ano
+  - cobrado_ano             # soma de VALOR_ORIGINAL_GRU, deduplicado por NUMERO_GRU
+  - n_gru
+  - n_divida_ativa
+  - n_pago
+  - n_suspensao_judicial
+  - n_parcelamento_deferido
+  - n_parcelamento_solicitado
+  - n_pendente
+  - pago_valor              # soma das GRUs com pagamento registrado
+  - parcelado_valor         # soma das GRUs em parcelamento deferido ou quitado, sem pagamento registrado
+  - em_aberto_valor         # cobrado_ano − pago_valor − parcelado_valor
+  - taxa_divida_ativa       # n_divida_ativa / n_gru — intensidade; NÃO é o alvo (o alvo é n_divida_ativa > 0, ADR-007)
+  - adimplencia_valor       # pago_valor / cobrado_ano
+  - nivel_receita           # qual conta da cadeia de queda foi usada (ADR-004)
+  - receita_anual           # DIOPS, 4º trimestre, com a cadeia de queda
+  - carga                   # cobrado_ano / receita_anual — só presente onde receita_anual > 0
+cobertura_minima_de_receita: config/parametros.yml#cobertura_minima.porte_no_painel_maduro
+regra_dura: "nenhum número é calculado sobre a união com painel-fluxo (ADR-005)"

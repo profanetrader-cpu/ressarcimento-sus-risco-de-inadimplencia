@@ -1,0 +1,6 @@
+faixa_carga,n_operadora_anos,massa_suficiente,pct_divida_ativa,pct_pago,pct_suspensao_judicial,pct_parcelamento_deferido,pct_parcelamento_solicitado,pct_pendente,carga_mediana
+C1,682,True,6.3,79.33,2.64,10.7,11.58,6.3,0.000922
+C2,681,True,12.04,61.23,6.9,22.17,24.08,14.54,0.002792
+C3,682,True,13.2,55.43,7.77,27.71,30.06,12.17,0.004957
+C4,681,True,22.17,39.94,10.57,34.95,38.18,16.74,0.00833
+C5,682,True,35.92,24.93,8.94,44.28,53.67,27.27,0.019594

@@ -1,0 +1,3 @@
+painel,janela,operadora_anos,operadora_anos_com_receita,cobertura_receita_pct,limiar_pct,cobertura_ok,cobertura_nos_anos_com_diops_pct,operadora_anos_com_carga_valida,operadoras_no_painel,operadoras_com_receita_em_algum_ano,carga_por_contraprestacoes_liquidas,carga_por_receitas_assistencia_saude,carga_por_receita_total
+painel-maduro,2015-2019,3685,3408,92.48,85.0,True,92.48,3408,845,770,3399,0,9
+painel-fluxo,2016-2026,17828,6409,35.95,70.0,False,39.69,6300,1687,803,6255,9,36

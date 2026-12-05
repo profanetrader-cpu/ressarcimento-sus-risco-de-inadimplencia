@@ -1,0 +1,18 @@
+# Contrato do painel-fluxo (I2/G3, ADR-005) — grão operadora × ano, a partir de
+# config/parametros.yml (janelas.painel_fluxo_inicio) até a competência mais recente do
+# instantâneo. Arquivo de referência:
+# dados/processados/3-analitico/painel-fluxo/painel-fluxo-com-carga.parquet
+grao: "operadora × ano"
+janela_de: config/parametros.yml#janelas.painel_fluxo_inicio
+chave: [REGISTRO_OPERADORA, ano]
+colunas_obrigatorias:
+  - REGISTRO_OPERADORA
+  - ano
+  - fluxo_cobrado           # diferença do VALOR_COBRADO_ACUMULADO do IEP entre o fim de dois anos, clipada em zero (ADR-005)
+  - fluxo_pago
+  - INDICE_ADIMPLENCIA      # do IEP, já é razão — não diferenciado
+  - nivel_receita
+  - receita_anual
+  - carga                   # fluxo_cobrado / receita_anual — só presente onde receita_anual > 0
+cobertura_minima_de_receita: config/parametros.yml#cobertura_minima.porte_no_painel_fluxo
+regra_dura: "nenhum número é calculado sobre a união com painel-maduro (ADR-005); usado para validade externa, não para medir o efeito"

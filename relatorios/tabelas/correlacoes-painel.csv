@@ -1,0 +1,9 @@
+variavel,carga,cobrado_ano,receita_anual,n_gru,tem_divida_ativa,adimplencia_valor,tem_suspensao_judicial,tem_parcelamento
+carga,1.0,0.387,-0.245,0.158,0.263,-0.423,0.088,0.312
+cobrado_ano,0.387,1.0,0.75,0.608,0.167,-0.259,0.234,0.22
+receita_anual,-0.245,0.75,1.0,0.522,-0.016,0.016,0.196,0.022
+n_gru,0.158,0.608,0.522,1.0,-0.043,0.066,0.189,0.035
+tem_divida_ativa,0.263,0.167,-0.016,-0.043,1.0,-0.522,0.187,0.157
+adimplencia_valor,-0.423,-0.259,0.016,0.066,-0.522,1.0,-0.192,-0.72
+tem_suspensao_judicial,0.088,0.234,0.196,0.189,0.187,-0.192,1.0,-0.058
+tem_parcelamento,0.312,0.22,0.022,0.035,0.157,-0.72,-0.058,1.0
