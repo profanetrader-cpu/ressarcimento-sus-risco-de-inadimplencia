@@ -1,0 +1,135 @@
+#!/usr/bin/env bash
+# Executor de tarefas do projeto. Ponto de entrada no hospedeiro.
+#
+#   ./tarefa                 lista as tarefas
+#   ./tarefa tudo            reproduz o projeto inteiro a partir do snapshot versionado
+#   ./tarefa teste-ambiente --titulo "..." --descricao "..." [--maquina "..."]
+#
+# Por que um script e não um Makefile como ponto de entrada: o hospedeiro só precisa de
+# bash e de um motor de contêiner. Exigir `make` acrescentaria uma dependência de
+# hospedeiro sem nenhum ganho — e ela não está presente em toda máquina, o que o teste
+# de ambiente detectou na primeira execução. O Makefile continua existindo e apenas
+# encaminha para cá, para quem preferir `make`.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+# Depois do cd, "$EU" relativo deixa de apontar para este arquivo; as tarefas compostas
+# chamam o script pelo nome, a partir da pasta dele.
+EU="./$(basename "${BASH_SOURCE[0]}")"
+EXEC=container/executar.sh
+
+FIG=relatorios/figuras/i0-fatia-vertical.png
+
+ajuda() {
+  cat <<'FIM'
+Tarefas:
+  tudo             REPRODUZ O PROJETO: verificar, restaurar-instantaneo, conformar, qualidade,
+                   reconciliar, i2, i3, i4, publicar-tabelas e verificar de novo — sem rede
+  ambiente         constrói a imagem do contêiner
+  versoes          versões das bibliotecas dentro do contêiner
+  verificar        executa as verificações de unidade e de contrato
+  fatia            fatia vertical da I0: da amostra sintética à figura (idempotente)
+  congelar         I1/G2 — coleta as 4 fontes do portal e congela (recusa sobrescrever sem --recongelar)
+  conformar        I1/G2 — tipos, encoding, chaves e deduplicação pela chave da cobrança
+  qualidade        I1/G2 — perfil de qualidade por coluna das tabelas conformadas
+  reconciliar      I1/G2 — soma própria (deduplicada) contra o total oficial da ANS
+  publicar-instantaneo   grava dados/brutos/ em dados/instantaneo/ (fatiado, versionável)
+  restaurar-instantaneo  reconstrói dados/brutos/ a partir de dados/instantaneo/, hash conferido
+  i1               congelar + conformar + qualidade + reconciliar, em ordem
+  integrar         I2/G3 — agregações operadora-ano: numerador, receita (DIOPS c/ queda), fluxo (IEP)
+  paineis          I2/G3 — constrói painel-maduro e painel-fluxo, cobertura medida
+  composicao       I2/G3 — composição do desfecho por faixa de carga (roda antes do gradiente)
+  gradiente        I2/G3 — gradiente preliminar por faixa (sem robustez; recusa rodar sem composicao)
+  descritiva       I2/G3 — série anual, distribuições, cortes dos quintis, correlações, padrão por ano
+  notebooks        executa todo notebook de notebooks/ e grava o resultado de volta no arquivo
+  i2               integrar + paineis + composicao + gradiente + descritiva + notebooks, em ordem
+  metrica-efeito   I3/G4 — carga com IC por bootstrap, os dois estimandos, porte ao lado
+  estratificacao   I3/G4 — modalidade, UF e faixa de porte; inversão de sinal
+  confronto        I3/G4 — confronto formal com a linha de base preliminar
+  criterios        I3/G4 — avalia os critérios de fracasso e registra o veredito
+  ativo-total      I3/G4 — conferência de ordem de grandeza dívida/ativo total (ADR-004)
+  i3               metrica-efeito + estratificacao + confronto + criterios + ativo-total, em ordem
+  ataque-numerador I4/G5 — decompõe o numerador: volume de atendimento vs preço, concentração
+  vies-selecao     I4/G5 — efeito de seleção como faixa, quatro recortes
+  variavel-omitida I4/G5 — insolvência geral e litigiosidade, testadas e descartadas ou não
+  excedente        I4/G5 — RQ11: valor cobrado que excede a soma dos atendimentos, com origem única
+  ordenacoes-da-fila  I4/G5 — o que cada ordenação da fila alcança (carga, valor absoluto, porte): casos, valor, AUC
+  i4               ataque-numerador + vies-selecao + variavel-omitida + excedente + ordenacoes-da-fila, em ordem
+  publicar-tabelas I5/G6 — deriva dados/processados/4-publicacao/ de relatorios/tabelas por código
+  teste-ambiente   teste de ambiente com relatório  (--titulo e --descricao obrigatórios)
+  shell            abre um shell dentro do contêiner
+  limpar           remove saídas regeráveis (nunca toca em dados/brutos nem em dados/instantaneo)
+FIM
+}
+
+# Idempotência: a fatia só é refeita quando alguma entrada é mais nova que a saída.
+precisa_refazer() {
+  local saida=$1; shift
+  [ -f "$saida" ] || return 0
+  for entrada in "$@"; do
+    [ -e "$entrada" ] || continue
+    [ "$entrada" -nt "$saida" ] && return 0
+  done
+  return 1
+}
+
+case "${1:-ajuda}" in
+  ajuda|-h|--help) ajuda ;;
+  ambiente)       $EXEC python -c "print('imagem pronta')" ;;
+  versoes)        $EXEC python -m src.comum.versoes ;;
+  verificar)      $EXEC python -m verificacao.executar ;;
+  fatia)
+      if precisa_refazer "$FIG" src/analise/fatia_vertical.py src/comum config/parametros.yml; then
+        $EXEC python -m src.analise.fatia_vertical
+      else
+        echo "[fatia] saída atualizada; nada a fazer"
+      fi ;;
+  congelar)       shift; $EXEC python -m src.coleta.congelar "$@" ;;
+  conformar)      shift; $EXEC python -m src.transformacao.conformar "$@" ;;
+  qualidade)      $EXEC python -m src.qualidade.perfil ;;
+  reconciliar)    $EXEC python -m src.qualidade.reconciliacao ;;
+  publicar-instantaneo)  $EXEC python -m src.coleta.instantaneo publicar ;;
+  restaurar-instantaneo) $EXEC python -m src.coleta.instantaneo restaurar ;;
+  i1)             "$EU" congelar && "$EU" conformar && "$EU" qualidade && "$EU" reconciliar ;;
+  integrar)       $EXEC python -m src.transformacao.integrar ;;
+  paineis)        $EXEC python -m src.transformacao.paineis ;;
+  composicao)     $EXEC python -m src.qualidade.composicao_desfecho ;;
+  gradiente)      $EXEC python -m src.analise.gradiente_preliminar ;;
+  descritiva)     $EXEC python -m src.analise.descritiva ;;
+  notebooks)      $EXEC python -m src.analise.notebooks ;;
+  i2)             "$EU" integrar && "$EU" paineis && "$EU" composicao && "$EU" gradiente && "$EU" descritiva && "$EU" notebooks ;;
+  metrica-efeito) $EXEC python -m src.analise.metrica_efeito ;;
+  estratificacao) $EXEC python -m src.analise.estratificacao ;;
+  confronto)      $EXEC python -m src.qualidade.confronto_linha_base ;;
+  criterios)      $EXEC python -m src.qualidade.criterios_de_fracasso ;;
+  ativo-total)    $EXEC python -m src.qualidade.conferencia_ativo_total ;;
+  i3)             "$EU" metrica-efeito && "$EU" estratificacao && "$EU" confronto && "$EU" criterios && "$EU" ativo-total ;;
+  ataque-numerador) $EXEC python -m src.analise.ataque_numerador ;;
+  vies-selecao)   $EXEC python -m src.qualidade.vies_de_selecao ;;
+  variavel-omitida) $EXEC python -m src.qualidade.variavel_omitida ;;
+  excedente)      $EXEC python -m src.qualidade.excedente_sem_causa ;;
+  ordenacoes-da-fila) $EXEC python -m src.analise.ordenacoes_da_fila ;;
+  i4)             "$EU" ataque-numerador && "$EU" vies-selecao && "$EU" variavel-omitida && "$EU" excedente && "$EU" ordenacoes-da-fila ;;
+  publicar-tabelas) $EXEC python -m src.transformacao.publicar_tabelas ;;
+  teste-ambiente) shift; $EXEC python -m verificacao.ambiente.testar_ambiente "$@" ;;
+  tudo)
+      # Do clone limpo aos números publicados, sem rede: restaura o bruto do snapshot
+      # versionado (hash conferido), roda a cadeia inteira e verifica antes e depois.
+      # A coleta ao vivo (congelar/i1) fica de fora de propósito — ela depende do portal
+      # e, se a fonte tiver mudado, produz os números de outro snapshot.
+      "$EU" verificar && "$EU" restaurar-instantaneo && "$EU" conformar && "$EU" qualidade \
+        && "$EU" reconciliar && "$EU" i2 && "$EU" i3 && "$EU" i4 && "$EU" publicar-tabelas \
+        && "$EU" verificar \
+        && echo "[tudo] cadeia completa. 'git status --short relatorios dados/processados/4-publicacao' vazio = reprodução idêntica à publicada." ;;
+  shell)          $EXEC --shell ;;
+  limpar)
+      # Tudo que o pipeline regera: dados/processados/ inteiro (1-conformado a
+      # 4-publicacao), relatorios/tabelas/ e relatorios/figuras/, logs/. NUNCA
+      # dados/brutos/, dados/instantaneo/, nem relatorios/ambiente/. Tabelas, figuras e
+      # 4-publicacao são versionadas como resultado publicado: depois de limpar, o git
+      # as mostra como removidas até './tarefa tudo' regerá-las.
+      find dados/processados -type f ! -name '.gitkeep' -delete
+      find relatorios/tabelas relatorios/figuras -type f ! -name '.gitkeep' -delete
+      find logs -type f ! -name '.gitkeep' -delete
+      echo "saídas regeráveis removidas; dados/brutos, dados/instantaneo e relatorios/ambiente intocados" ;;
+  *) echo "tarefa desconhecida: $1" >&2; ajuda; exit 2 ;;
+esac

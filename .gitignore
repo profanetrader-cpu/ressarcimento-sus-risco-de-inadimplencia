@@ -1,0 +1,35 @@
+# Dado bruto não é versionado em dados/brutos/ — a cópia versionada vive em dados/instantaneo/.
+dados/brutos/*
+!dados/brutos/.gitkeep
+!dados/brutos/MANIFESTO.md
+!dados/brutos/amostra/
+dados/brutos/amostra/*
+!dados/brutos/amostra/.gitkeep
+
+# Camadas processadas: regeradas pelo pipeline, grandes demais para versionar. O padrão
+# ignora o CONTEÚDO de cada camada, não a pasta — é o que permite versionar o .gitkeep e
+# faz a estrutura existir num clone limpo.
+dados/processados/1-conformado/*
+dados/processados/2-integrado/*
+dados/processados/3-analitico/*
+!dados/processados/*/.gitkeep
+# dados/processados/4-publicacao/ É versionada: são as tabelas pequenas que alimentam o
+# painel, derivadas por código de relatorios/tabelas/.
+
+# Tabelas e figuras de resultado SÃO versionadas: são o resultado publicado, é para elas
+# que os documentos apontam, e é contra elas que uma reprodução se confere
+# (`git status --short relatorios` vazio depois de `./tarefa tudo`). Só a fatia da I0,
+# feita sobre amostra sintética, fica de fora.
+relatorios/tabelas/i0-*
+relatorios/figuras/i0-*
+
+# Logs de execução: o formato é versionado, o conteúdo não.
+logs/*
+!logs/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Trava de execução única (container/executar.sh) — estado local, não histórico.
+.execucao.lock

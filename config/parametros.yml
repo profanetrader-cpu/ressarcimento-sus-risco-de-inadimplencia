@@ -1,0 +1,35 @@
+# Parâmetros do projeto. Nenhum número mágico no código: tudo que é escolha vem daqui.
+projeto:
+  nome: "Ressarcimento ao SUS — carga de dívida e risco de inadimplência"
+  semente: 20260902          # determinismo: duas execuções produzem os mesmos números
+
+janelas:
+  painel_maduro: [2015, 2019]   # coorte com desfecho maturado (ADR-005)
+  painel_fluxo_inicio: 2016     # série que atravessa a mudança de regime
+
+metrica:
+  faixas: 5                     # quintis de carga
+  massa_minima_celula: 100      # abaixo disso a célula sai do cálculo de dispersão
+
+criterios_de_fracasso:          # fixados antes de medir (plano §1)
+  gradiente_minimo: 2.0
+  limite_inferior_minimo: 1.5
+
+cobertura_minima:               # junção abaixo disso não passa no portão
+  porte_no_painel_maduro: 0.85
+  porte_no_painel_fluxo: 0.70
+
+incerteza:
+  metodo: "bootstrap agrupado na operadora"   # ADR-006
+  replicas: 2000
+  nivel: 0.95
+  cortes_recalculados_por_replica: true
+
+sobrevivencia:
+  ano_de_referencia: 2025       # "ainda gera cobrança" = tem GRU com competência neste ano
+
+excedente:
+  tolerancia_reais: 0.50        # diferença GRU × soma dos atendimentos abaixo disso é arredondamento
+
+reconciliacao:
+  tolerancia_pct: 0.1           # soma própria × total oficial da ANS: acima disso a verificação acusa

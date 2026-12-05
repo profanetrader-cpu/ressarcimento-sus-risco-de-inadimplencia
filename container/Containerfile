@@ -1,0 +1,24 @@
+# Ambiente de execução do projeto. Versões travadas: o contêiner é o contrato de
+# reprodutibilidade, e contrato com versão flutuante não é contrato.
+FROM docker.io/library/python:3.13-slim-bookworm
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    MPLBACKEND=Agg \
+    TZ=UTC
+
+WORKDIR /trabalho
+
+COPY requisitos.txt /tmp/requisitos.txt
+RUN python -m pip install --no-cache-dir --upgrade pip==25.2 \
+ && python -m pip install --no-cache-dir -r /tmp/requisitos.txt \
+ && rm -f /tmp/requisitos.txt \
+ # Kernel registrado em --sys-prefix, não em $HOME: o contêiner troca de HOME conforme
+ # quem executa (ver executar.sh), e um kernelspec preso ao HOME de build desapareceria
+ # em tempo de execução.
+ && python -m ipykernel install --sys-prefix --name python3
+
+# Sem ENTRYPOINT que troque de usuário: sob execução sem privilégio de root no
+# hospedeiro, o usuário do contêiner precisa mapear para o dono dos arquivos, ou
+# nada do que for gravado no volume sai com dono correto.
+CMD ["python", "--version"]

@@ -1,0 +1,52 @@
+# Fontes do projeto. URL, formato, volume e resumo criptográfico preenchidos
+# no congelamento do instantâneo (I1) — ver dados/brutos/MANIFESTO.md para o
+# detalhe por arquivo e config/esquemas/ para o contrato de esquema.
+fontes:
+  ressarcimento:
+    descricao: Ressarcimento ao SUS — atendimentos cobrados, cobrança, pagamento,
+      dívida ativa
+    grao: linha de atendimento
+    periodo:
+    - 2001
+    - 2025
+    url: https://dadosabertos.ans.gov.br/FTP/PDA/dados_ressarcimento_SUS_operadora_planos_saude/ressarc_SUS_operadora_plano.zip
+    sha256: b2fcb3bd7ee79bb82d8796a86544d6d71db8c648a8a67d02575d5fc64075ab1e
+    formato: ZIP, 25 membros CSV (';', com aspas)
+    arquivos: 1
+    volume_bytes: 427683156
+    data_snapshot_utc: '2026-09-02T08:01:08+00:00'
+  diops:
+    descricao: Demonstrações contábeis trimestrais das operadoras
+    grao: operadora x trimestre x conta contábil
+    periodo:
+    - 2015
+    - 2025
+    url: https://dadosabertos.ans.gov.br/FTP/PDA/demonstracoes_contabeis/{ano}/{trimestre}T{ano}.zip
+    sha256: 4585f28a36f0ac3d4d5a00cd6fcdfe05f0083a1a2492b28326003b7639ed11e8
+    formato: 43 ZIP de 44 esperados (11 anos × 4 trimestres; 3T2017 não existe na fonte), 1 membro CSV cada (';')
+    arquivos: 43
+    volume_bytes: 337299181
+    data_snapshot_utc: '2026-09-02T08:01:08+00:00'
+  iep:
+    descricao: Índice de Efetivo Pagamento — cobrado, pago e parcelado acumulados
+    grao: operadora x competência
+    periodo:
+    - 2014-07
+    - 2026-07
+    url: https://dadosabertos.ans.gov.br/FTP/PDA/ressarcimento_ao_SUS_indice_efetivo_pagamento/
+    sha256: 8ddbdf826ea1928c8f86d857929ea2064e90c1238affdee73f19a575969fe386
+    formato: 85 CSV soltos (';'), 2 safras de layout
+    arquivos: 85
+    volume_bytes: 27534174
+    data_snapshot_utc: '2026-09-02T08:01:08+00:00'
+  cadastro:
+    descricao: Cadastro de operadoras, ativas e canceladas
+    grao: operadora
+    periodo: null
+    url: https://dadosabertos.ans.gov.br/FTP/PDA/operadoras_de_plano_de_saude_ativas/Relatorio_cadop.csv
+      (+ Relatorio_cadop_canceladas.csv)
+    sha256: 90f1c01d9a472e041500b9a353d4bcf66ee8774a2bc70987b9e18b5059fbce60
+    formato: 2 CSV soltos (';', com aspas)
+    arquivos: 2
+    volume_bytes: 1382510
+    data_snapshot_utc: '2026-09-02T08:01:08+00:00'
