@@ -1,0 +1,32 @@
+{
+ "nome_original": "ressarc_SUS_operadora_plano.zip",
+ "bytes_total": 427683156,
+ "sha256_total": "d9089d53acc94c2aa416dab0de043158c6b00aaac21935c8a61a5b10b887a8e7",
+ "pedacos": [
+  {
+   "nome": "ressarc_SUS_operadora_plano.zip.part000",
+   "bytes": 90000000,
+   "sha256": "5ec104a3b5a65f1967a77403be472ecc9f78314a8d51ac3dabe24e21189c9d9a"
+  },
+  {
+   "nome": "ressarc_SUS_operadora_plano.zip.part001",
+   "bytes": 90000000,
+   "sha256": "ca62e02582ba21dd35b9174081f5665973ac5261aa146c9b88089631e37353be"
+  },
+  {
+   "nome": "ressarc_SUS_operadora_plano.zip.part002",
+   "bytes": 90000000,
+   "sha256": "143a2b09c90aa40a0e1cdb1a332f13572160560d6ea47bbfb8909d1cf249f57d"
+  },
+  {
+   "nome": "ressarc_SUS_operadora_plano.zip.part003",
+   "bytes": 90000000,
+   "sha256": "f4c09a32bd8c692d80f696ce0aa5d01115f8252eca5225376d22d90902af589f"
+  },
+  {
+   "nome": "ressarc_SUS_operadora_plano.zip.part004",
+   "bytes": 67683156,
+   "sha256": "bda8db24a454dfdf7245c4953f39866b8897c19392177206d8db4ed3795ec75d"
+  }
+ ]
+}

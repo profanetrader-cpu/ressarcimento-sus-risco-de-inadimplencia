@@ -1,0 +1,796 @@
+{
+ "arquivos": [
+  {
+   "caminho_em_brutos": "ressarcimento/ressarc_SUS_operadora_plano.zip",
+   "sha256": "d9089d53acc94c2aa416dab0de043158c6b00aaac21935c8a61a5b10b887a8e7",
+   "bytes": 427683156,
+   "fatiado": true
+  },
+  {
+   "caminho_em_brutos": "diops/2015/1T2015.zip",
+   "sha256": "e79d18840f1f9b6a6e07757cc9550c766b38c41e1333006d632ed77baaca6827",
+   "bytes": 5465965,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2015/2T2015.zip",
+   "sha256": "1c80b27934bed50c4d0b3426b31275b2a85b6c967dd923a3d0ae551c627a792c",
+   "bytes": 5600730,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2015/3T2015.zip",
+   "sha256": "e179732759db2c7afbaea64794c7f3ce467c1184ce5348270eeb59f66927d4d4",
+   "bytes": 5646210,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2015/4T2015.zip",
+   "sha256": "6e0c3e038558e343974954df8ff12906a6f9c898356779e26ace54503fa18565",
+   "bytes": 6651163,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2016/1T2016.zip",
+   "sha256": "425ed5d2369c5b2c8d52af1ea3cac56abe2cd685dfc88fda7129ac43ed341f76",
+   "bytes": 5554813,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2016/2T2016.zip",
+   "sha256": "71f9870f097f5f7bfbb709abcc64d8ec63be5a18b8282d2d096b4152aa9ebc10",
+   "bytes": 5650219,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2016/3T2016.zip",
+   "sha256": "f52fb5d1ab3fe34cf2eb4e6a7adcc06da3620536a9af5ef060b255f4fb5d73b3",
+   "bytes": 5756410,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2016/4T2016.zip",
+   "sha256": "2d3cc56f768d1d7d65d99589d1dfe075ddd0c1b11b98af2b613be262816649fe",
+   "bytes": 6831864,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2017/1T2017.zip",
+   "sha256": "f316e5ef49eae9aa4c408479c7234862eefae63416bd906811d85cf5af7ba851",
+   "bytes": 6260936,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2017/2T2017.zip",
+   "sha256": "7d19d20d790ce7969576361cc7748aefbb8f06f1bfea12e55aa1a38c668b6857",
+   "bytes": 6424118,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2017/4T2017.zip",
+   "sha256": "060106d1c4e92b3be97b89aca7717127598f6edda5261e3fa8c54bbac80d7014",
+   "bytes": 7777087,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2018/1T2018.zip",
+   "sha256": "39b8d0152704a1693c9a35a66f216c1fbaa40b4cec5e6ba8b987a6ec5d6457ec",
+   "bytes": 6175552,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2018/2T2018.zip",
+   "sha256": "b5007c00249242867447852f35ceaba27c0a17b7182aaeffa7a0ca72763bd72d",
+   "bytes": 6246660,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2018/3T2018.zip",
+   "sha256": "9a2894af61814334da95a4de0ba314f942714360e3445f77ba5f66f14d7a69a3",
+   "bytes": 6752435,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2018/4T2018.zip",
+   "sha256": "2327f5900b8c79502e7b9db1ab75ed1ce074f3471f2dfa41629c63b4df7bd644",
+   "bytes": 7663425,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2019/1T2019.zip",
+   "sha256": "19c21d2651f5e689d039fd2804e587f3a8a8a9e1d0a984792bd7c54429b2fb4b",
+   "bytes": 6519688,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2019/2T2019.zip",
+   "sha256": "b6e3169260831aad3e42a6a9dbacdf511b52c0341227799b3a50b0ea762c05bd",
+   "bytes": 6681781,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2019/3T2019.zip",
+   "sha256": "73a5696f6e6dfe1054d6bdc60fd6d14a64584f493b562eef8ce57aecae0f53a3",
+   "bytes": 7085707,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2019/4T2019.zip",
+   "sha256": "9916ac2ec001db372628eb389d0a9fff41bf3ef1dc48762fb782f6e7cb817dcb",
+   "bytes": 8705542,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2020/1T2020.zip",
+   "sha256": "4ba97dbf7e78168a7e99c693bc963bcd6123e68774cec085bcd8ee7f5d128195",
+   "bytes": 6939577,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2020/2T2020.zip",
+   "sha256": "2e4b5dd1a77e8cb0b9174eeeeabe592aa4eb764fe3818de0161ace3a6cb205fc",
+   "bytes": 6767878,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2020/3T2020.zip",
+   "sha256": "0259334319e8dfc7ef8daac0b2020cb77d9a1db37a9379f2fc31ee0fde10130b",
+   "bytes": 6899054,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2020/4T2020.zip",
+   "sha256": "461c7036b43c0c7af769cc4af879a786350684f1b8cae97da1f314924462c397",
+   "bytes": 8489679,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2021/1T2021.zip",
+   "sha256": "201cddb1745fce2d8c7fa811700cc723cf76c312947caf8e5ed18c05c9d2b91c",
+   "bytes": 6862759,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2021/2T2021.zip",
+   "sha256": "5082cf83a73db563fea33546cecee2135123a85c60b036725e0e9e041dfe3ba3",
+   "bytes": 7177484,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2021/3T2021.zip",
+   "sha256": "82291028cfdcc4f1fb26958c268967da6f8b088c5c0189ad7404161ff237f74f",
+   "bytes": 7377420,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2021/4T2021.zip",
+   "sha256": "234daae5eabbd4f337e02c334e9105c0e1a7681c4f06abcbd915c23191c6c2f7",
+   "bytes": 10714799,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2022/1T2022.zip",
+   "sha256": "20b061fd470a26ce76e4d010088877c45e65fb504a8eae7c6cc565c4becbcadd",
+   "bytes": 8076335,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2022/2T2022.zip",
+   "sha256": "ca34d1f452307cd53715f5fbe59ddfc5c163df7c739fda38dcf7cb7d6f7fad7c",
+   "bytes": 9068919,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2022/3T2022.zip",
+   "sha256": "24746f411aca92b3310fb490269b56baf11f12b3f0da15851a6f217c86de1536",
+   "bytes": 9312763,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2022/4T2022.zip",
+   "sha256": "540467e29e3e15109dc4b282daa7c2519b08aa8b1cec1c4c27107d3bc853aff0",
+   "bytes": 10761463,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2023/1T2023.zip",
+   "sha256": "8652cdc5e820e2122b2febecb2aa52c0f7abb77304604a78f861e15718054147",
+   "bytes": 7942234,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2023/2T2023.zip",
+   "sha256": "1ab789990aca8b96cf5044c54282de6a6bf28f067dabb2680961c66c35d50ab8",
+   "bytes": 8868491,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2023/3T2023.zip",
+   "sha256": "94a8ffd7e7bd889b7a0488b4ed83d6fddfadc0116851395de0ba5e1a6984b185",
+   "bytes": 9952496,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2023/4T2023.zip",
+   "sha256": "bf952b4c880599663d48f75e5dae23d42b8692d297aa313ed9b3c7db94750667",
+   "bytes": 11292787,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2024/1T2024.zip",
+   "sha256": "f88cbd4be56ac46ca79a98fedae515d1079c043ad0ab7f4e29241d3182995749",
+   "bytes": 8234338,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2024/2T2024.zip",
+   "sha256": "31fc563a10de9118bf5e9954992f18944ea566df94206f3153f436e1de22600b",
+   "bytes": 9321273,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2024/3T2024.zip",
+   "sha256": "7b7ad38e7e13e8a0cf009c39ed7ab165976aca8ed8558f6df82e9869da451c60",
+   "bytes": 9548638,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2024/4T2024.zip",
+   "sha256": "8bcfa5fc0e2cf6dcb86214b517d956c6bf8bcf31fbe1a2b7ad9acd2d2e08615b",
+   "bytes": 11707252,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2025/1T2025.zip",
+   "sha256": "dffc2debc2b995394f87e75938bedd92fabcddd86230f7aded5c7d392b275e13",
+   "bytes": 8332930,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2025/2T2025.zip",
+   "sha256": "ce795c25f05b580b766988322deb95682a48d9b90f6a6e6e7b18f835ea8c5298",
+   "bytes": 9231840,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2025/3T2025.zip",
+   "sha256": "56bdcf2bb594d850e4a73ee1b6fdad6b99d24d0c95bef1c720a494865a6f23bd",
+   "bytes": 9462275,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "diops/2025/4T2025.zip",
+   "sha256": "58e9fc8e4ca0ee5bc68c15256c1fc86d9d2e09259ff0f775179ee1f783768f2d",
+   "bytes": 11506192,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2014_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "6d7d6a4956e3fa6c9a55fdcb95c3de95b0036f766462b4ce5737ec39e24c64fe",
+   "bytes": 445378,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2015_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "4f087a5d9e19c883298466794c80e4249282b3eb9a108f35a36d90b71968c95b",
+   "bytes": 1746556,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2016_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "5af6aa1c9d7b5c6b03e05b28721e0126daf24320e41b1698709ee28352e8be7f",
+   "bytes": 1757961,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2017_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "1d5cea4fab4d6aa3c72727603eccd943f84a7029b543ff82825e81210a9353b1",
+   "bytes": 1791644,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2018_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "202cc8d0253bc053c577a8122a09278b6a67aca89f1551f2001b0b7b85699aa3",
+   "bytes": 1817575,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/2019_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "4b36304dd513436fd831a436684e1d64501721face6d5896e96089f02a127f08",
+   "bytes": 1776452,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202001_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "6d35af40fb0408f3d7a8b6eb9c6ab3337e900aaaae7b1f792258015a7bfe0979",
+   "bytes": 177416,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202002_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "8c6df92e4bec23c477b968a7599d715f25397faa66c3718c8aac6b7a2ff72732",
+   "bytes": 177686,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202003_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "2840141f635325f7659e8089ec97af24ec86fc38421f53293107357925ec55a6",
+   "bytes": 178027,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202004_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "94f41b6fd9712cbdc76220b8546854c452ca0b9257aa23388ce5d386f03a52ab",
+   "bytes": 178181,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202005_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "3280cb103231acc47cd67c2021632e00e3c27bdaef380ca70b0880012147a91c",
+   "bytes": 178206,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202006_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "d2cb43f09f05784c3a70ef8de10417cb4f6faf5876ba2f45ded96b10f562638b",
+   "bytes": 178238,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202007_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "6ef7807baeed1d5cc753c70dd7a2854d7dd6eb9e1e61b3a312401fe5fc007495",
+   "bytes": 178237,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202008_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "d1394e630cfbc6644d04e0905e9adde0a2b21772481ea4746b76a8fd78bc559b",
+   "bytes": 178261,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202009_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "46490c789ac55361b643fc05d4b877d81edcbf6b9ce815bce9f28ba3dd5d96bf",
+   "bytes": 178255,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202010_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "fd5cef124309afebd182dd496676842e80872f8bb1cc1f4e8a40dc3e9759c8e1",
+   "bytes": 178576,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202011_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "af11ee2e8404f6e82e4c076e0da0a831e80064784ab69c062c0de1934489419d",
+   "bytes": 178614,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202012_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "679b77c654e8d473f48b190d15d58d06417b599f81b4f905a5d721172dc7cb3e",
+   "bytes": 177270,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202101_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "df4372cdd4385307f01798f465486116509ea7905eada8ea198ceced0971fef1",
+   "bytes": 178972,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202102_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "a7b098473fe2fba04b078a940d519d8066d0c56111bbb56c963de24615bd6b1a",
+   "bytes": 178968,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202103_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "929c1336e718d328bb78705611b299c97cbba58bb8c0109e729b50cd4ab55412",
+   "bytes": 179122,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202104_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9ff8d1d3064182874f7bf0c7762499582d7cd09f1f649534a741e5f45069f78c",
+   "bytes": 179374,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202105_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "f2c04907c61f4df07984a5c5ec6d065851bf3fe34d5cd790854f9fb7fab72dd0",
+   "bytes": 179422,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202106_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "e8556fd762b20eab217d21fd9b08b690483f56bd27825ceaf530745399c91e4f",
+   "bytes": 179896,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202107_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "54fef0e4ca74dc8739ba31d945786ce53fa32c9a9aa9aa9a2cc312233947c3dc",
+   "bytes": 179920,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202108_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "a58447f1c944cbd122011b4abb81c52d45023a41d655feab769cd193001fc166",
+   "bytes": 243798,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202109_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "1ae00e06fbc9b09f32b39a3a477c5cce5d9672903ed4b4f31e9db886832584a7",
+   "bytes": 243807,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202110_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "f54e5c83f63f40f625977d51e4008ff47ec0edb3499521d910db278e073f49d0",
+   "bytes": 244018,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202111_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "4b05f17a5facdb32d62b8c022022fda1748f47535e350c4bcf89fd0a5acc1801",
+   "bytes": 244022,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202112_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "a153bf9dfe9b1af272e360755807ced503b4b3e593c79a667003304ca8a1e514",
+   "bytes": 244217,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202201_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "56a999238547734ee0ebb13ca0db5e89446c073e030f6285c8c0ce77b83e8d21",
+   "bytes": 209884,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202202_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "18f011ce1c6c483161dc6ac9785e4dc04b27051d1cefb6269bd565de87523d5a",
+   "bytes": 244243,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202203_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "98f3d4702fec4d5e4fa545fdfd9e84a8ce1455368ad26b7688605549ff0a3d8c",
+   "bytes": 245053,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202204_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "3d635262fff1b23a946df11ae4631e2996120cf96d552b3db3c94e2435810283",
+   "bytes": 245085,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202205_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "7d8fde81244e069010f2335fa9adf64408ace07516b6deded412b47f7ba10213",
+   "bytes": 245099,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202206_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "36a22cf474670f4598274205f1f9efad07fbd13ef36c32c723041be2d840f6cc",
+   "bytes": 245367,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202207_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "7d1836f43bb48542021ee68c889b3c7637409b743be7e714eaf0afc4bb4c9702",
+   "bytes": 245332,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202208_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "967979d90570e5a4037b4c195e6e77ce2f36c86550ee3585d9b3f3d233f78f9a",
+   "bytes": 245402,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202209_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "94ded663b8b2d8fc829b1b0ea7ddbc3d64cd37d2403efdef01466a032f61fee5",
+   "bytes": 246170,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202210_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "e635faf66272b606939a8b33e6d8a3cd981f60af592dd770956a25cc2ce9e386",
+   "bytes": 246165,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202211_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "1eb879139b3bdf8c918ed9dd6d49855449a6c79dfa356a477444c87a53a9e2b3",
+   "bytes": 246663,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202212_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "b581aeab663d7e5db73f6e81b381b3d94ac98e4ba54a01f0c1c3c9f06f39230d",
+   "bytes": 246670,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202301_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "f7a03681fc4b1dfe267e732fbe3f9d40869a340f224d44cec2024a1172acbd70",
+   "bytes": 245005,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202302_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "48e7de93ab0bf487da4520ed6eb7df422eb3f51c52ff5055785ff4509de07294",
+   "bytes": 247262,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202303_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "ee112466ceb4ca1c7c30fd39ae7a423c6370e7e3f08afc46e3d96a278fbf9163",
+   "bytes": 247441,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202304_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "eb86d62702c8f32a4d78d287925905d87bac8da1d10e8041be23127a0b274f1d",
+   "bytes": 247544,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202305_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "534d504bc016d9306ad2cacb2457d9cd9bc0eb187174acd7c307cda47398ef43",
+   "bytes": 247911,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202306_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "bb75bb774f3fe447e6f6e848e4fd9501f5452806c796fba4f6a2271e2c9b8dc7",
+   "bytes": 247897,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202307_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "62ebda49bf921e52e9bd5c25f9aaae373289413b0ddc2226dfa38303697482d7",
+   "bytes": 247945,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202308_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "1cc45c1104d2349475293fceaf9cef8a2f28f0ede688486781c9e174d7452ad0",
+   "bytes": 247934,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202309_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "3651488a70d0dab3234ce9353c73ddc8c806dde49b3cdeb7ba4d59a1526b1081",
+   "bytes": 248407,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202310_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "240769d74c35e8744db133c6bd8533945fb25cbcf894275370c8832fb5df0755",
+   "bytes": 248206,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202311_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "d72fb438cc526f7241fc7a056b7d8f33196331d36d564dba7606c673d43d0455",
+   "bytes": 248191,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202312_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9b5fcf848cad5a1d2e244743373c7131da043a7583b650065912686489a6688a",
+   "bytes": 248445,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202401_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "cc57bed0d5cfa343fd84dd387c3db81f8de6ee6761b8f4acc357db75023edd3a",
+   "bytes": 246730,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202402_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "3fb7c15123149f77e02c5eb84a51d36e62d82f992935fec88a906ca900a8ec10",
+   "bytes": 248350,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202403_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9ddba3ca5a3444d7053aabedeee3bfa207ad8cf8e2a7797781ec3e0355d88c87",
+   "bytes": 249099,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202404_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "b0be9755360cd7dca02a6dfc9039eaefb73d7ac7a758fe0ebb704b8167695f8e",
+   "bytes": 249128,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202405_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "491de7ba179e4cbe0095ba88a37abfee18870b0ca4055fae6982e7f0d75f608e",
+   "bytes": 249012,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202406_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "397b902f55c96a3e1e9790b4ecc542904f46aa8e9fd3a675a9e62eda294955be",
+   "bytes": 249068,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202407_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "78b88286403fe5dd4ea1a7d77efea01e667e85de1a231272cea9195a61ec2624",
+   "bytes": 248990,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202408_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "14f35e8c6c7dc81d3dc40fdda910ac169b535478b41f543f113562b6e7d6b4df",
+   "bytes": 249000,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202409_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9c54dbc360c7d8633dcb4b487e258868a775091e71d300df5e5daf6f048f002c",
+   "bytes": 249121,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202410_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "320b9de19287d0fe5f5b35f158a639660179120af90637386844ba4e0eb11d5a",
+   "bytes": 249067,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202411_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "91f362684e581fe7b3e84a4222e07d3725dff1c61eba5678489f0764addb647d",
+   "bytes": 249088,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202412_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "7adf2a48ce2991f24f98dc02e5842b25eea8e6817cbb5105767c88d125c00d1f",
+   "bytes": 249123,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202501_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "ca1d22dd27774d75de2626c2c46d2c44f1b05780a8b502db2a0dc2d7d5c1a47d",
+   "bytes": 247364,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202502_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "206130f69551294252512825aa8f2e3eca993d59f7238c3aebc0f0c51fc01932",
+   "bytes": 249084,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202503_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "4c514bc8b32279323a54bb5aa337fb563d3c5dae8848706f3ecc464647bd624d",
+   "bytes": 249129,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202504_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "49260d1d51d07568ad6e40e2120d68a3a9191017722c05a9ace82a6f1cc0e628",
+   "bytes": 249015,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202505_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "ce308e1e160c787b5ea8d48ffaf685e343d14dba636a0b6050b784a99c56764a",
+   "bytes": 248972,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202506_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "c4bf91a528aa0d2cebc81f1392902d1c5512f5c4e944c597075b324eb7328246",
+   "bytes": 249201,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202507_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "dca696ce54d32df7820dc35ae98c5bd19e0c5d47d4bc20b6955274d7e7378368",
+   "bytes": 249089,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202508_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "7952da7d7ae158c523f46c88e4989bb80c7bf84399008b5cd98b75bdbc0dbb21",
+   "bytes": 249023,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202509_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9770c013c29459208c029c8bc015befc49b08a4b93ec59e16e3e29e4907ee749",
+   "bytes": 248638,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202510_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "19269b79ac706c8c1185847fa771978f0dd1a644d4dad3ada4737fba5cd86708",
+   "bytes": 248236,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202511_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "efd92cc124e9381ffc9dc1be07c6037aadd07351cd7c61cc382eef930ddaf30e",
+   "bytes": 247979,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202512_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "9405d8a2d87896a68a1b6fad4c942a0f8a391f22944f14e6947891ebdf3dccbc",
+   "bytes": 248004,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202601_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "20579dfcbcd6c24d428f3ec14e3b1bc8989fdc6e40a2eb3367b09405e38abc0e",
+   "bytes": 246386,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202602_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "62f9327a361559e11c13eb6d6a3fa86dfad3028868e44dc3ecca31c50c83770f",
+   "bytes": 248698,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202603_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "896bab41c4df1696b1d56031291d18ff27ae74f329c2bb3876301107f28421e1",
+   "bytes": 247859,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202604_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "6576015fd305f884011787a6d9df5b24548e67b7c4166448f2581f37d97ec93e",
+   "bytes": 247509,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202605_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "4bb5877f398f422d6cceed3c8777d4f4fd27262de980dafeee701d9e65c25d07",
+   "bytes": 247468,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202606_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "bd675f749a77d7c78c2f77a7cd3531d3e8d2e6a5e7abd93297dbd6ee8b436959",
+   "bytes": 247705,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "iep/202607_Indice_de_Efetivo_Pagamento.csv",
+   "sha256": "160f8dea6f8820a5ecd1c4ea753a2b396d10dae8294468d5e000b687daec7a77",
+   "bytes": 247649,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "cadastro/Relatorio_cadop.csv",
+   "sha256": "32b429ea6932675d523b0a001d1946c7ea43be7640fa164c33d317891defa2ab",
+   "bytes": 349616,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "cadastro/Relatorio_cadop_canceladas.csv",
+   "sha256": "2aa397b466879c9e790372f8d45873e94ab89d98ce74086904a01c63a1ebbe4a",
+   "bytes": 1032894,
+   "fatiado": false
+  },
+  {
+   "caminho_em_brutos": "reconciliacao/PDA_Cobranca_e_Arrecadacao_SUS.csv",
+   "sha256": "a82443f47d2e676a35ce9c39bf99c8bf2a59a9c9a90684825c0a50e8f28935f3",
+   "bytes": 252,
+   "fatiado": false
+  }
+ ]
+}
