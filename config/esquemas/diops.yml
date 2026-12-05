@@ -1,0 +1,23 @@
+# Contrato de esquema — diops
+# Gerado no congelamento a partir do cabeçalho REAL de todo arquivo da
+# série (não só das pontas) — ver src/coleta/congelar.py.
+safras:
+- safra: 1
+  colunas:
+  - DATA
+  - REG_ANS
+  - CD_CONTA_CONTABIL
+  - DESCRICAO
+  - VL_SALDO_FINAL
+  quantidade_de_arquivos: 26
+  exemplo: 1T2015.csv
+- safra: 2
+  colunas:
+  - DATA
+  - REG_ANS
+  - CD_CONTA_CONTABIL
+  - DESCRICAO
+  - VL_SALDO_INICIAL
+  - VL_SALDO_FINAL
+  quantidade_de_arquivos: 17
+  exemplo: 4T2021.csv

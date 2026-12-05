@@ -1,0 +1,33 @@
+# Contrato de esquema — iep
+# Gerado no congelamento a partir do cabeçalho REAL de todo arquivo da
+# série (não só das pontas) — ver src/coleta/congelar.py.
+safras:
+- safra: 1
+  colunas:
+  - COMPETENCIA
+  - CODIGO_OPERADORA
+  - RAZAO_SOCIAL
+  - SITUACAO_OPERADORA
+  - VALOR_PAGO_ACUMULADO
+  - VALOR_PARCELADO_ACUMULADO
+  - VALOR_COBRADO_ACUMULADO
+  - INDICE_ADIMPLENCIA
+  quantidade_de_arquivos: 25
+  exemplo: 2014_Indice_de_Efetivo_Pagamento.csv
+- safra: 2
+  colunas:
+  - COMPETENCIA
+  - CODIGO_OPERADORA
+  - RAZAO_SOCIAL
+  - SITUACAO_OPERADORA
+  - VALOR_PAGO_ACUMULADO
+  - VALOR_PARCELADO_ACUMULADO
+  - VALOR_COBRADO_ACUMULADO
+  - INDICE_ADIMPLENCIA
+  - VALOR_PAGO_ACUMULADO_5ANOS
+  - VALOR_PARCELADO_ACUMULADO_5ANOS
+  - VALOR_COBRADO_ACUMULADO_5ANOS
+  - INDICE_ADIMPLENCIA_5ANOS
+  - DT_ATUALIZACAO
+  quantidade_de_arquivos: 60
+  exemplo: 202108_Indice_de_Efetivo_Pagamento.csv

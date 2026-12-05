@@ -1,0 +1,54 @@
+# Contrato de esquema — cadastro
+# Gerado no congelamento a partir do cabeçalho REAL de todo arquivo da
+# série (não só das pontas) — ver src/coleta/congelar.py.
+safras:
+- safra: 1
+  colunas:
+  - REGISTRO_OPERADORA
+  - CNPJ
+  - RAZAO_SOCIAL
+  - NOME_FANTASIA
+  - MODALIDADE
+  - LOGRADOURO
+  - NUMERO
+  - COMPLEMENTO
+  - BAIRRO
+  - CIDADE
+  - UF
+  - CEP
+  - DDD
+  - TELEFONE
+  - FAX
+  - ENDERECO_ELETRONICO
+  - REPRESENTANTE
+  - CARGO_REPRESENTANTE
+  - REGIAO_DE_COMERCIALIZACAO
+  - DATA_REGISTRO_ANS
+  quantidade_de_arquivos: 1
+  exemplo: Relatorio_cadop.csv
+- safra: 2
+  colunas:
+  - REGISTRO_OPERADORA
+  - CNPJ
+  - RAZAO_SOCIAL
+  - NOME_FANTASIA
+  - MODALIDADE
+  - LOGRADOURO
+  - NUMERO
+  - COMPLEMENTO
+  - BAIRRO
+  - CIDADE
+  - UF
+  - CEP
+  - DDD
+  - TELEFONE
+  - FAX
+  - ENDERECO_ELETRONICO
+  - REPRESENTANTE
+  - CARGO_REPRESENTANTE
+  - REGIAO_DE_COMERCIALIZACAO
+  - DATA_REGISTRO_ANS
+  - DATA_DESCREDENCIAMENTO
+  - MOTIVO_DO_DESCREDENCIAMENTO
+  quantidade_de_arquivos: 1
+  exemplo: Relatorio_cadop_canceladas.csv

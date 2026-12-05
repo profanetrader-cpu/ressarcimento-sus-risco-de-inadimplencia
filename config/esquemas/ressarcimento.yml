@@ -1,0 +1,31 @@
+# Contrato de esquema — ressarcimento
+# Gerado no congelamento a partir do cabeçalho REAL de todo arquivo da
+# série (não só das pontas) — ver src/coleta/congelar.py.
+safras:
+- safra: 1
+  colunas:
+  - COMPETENCIA
+  - ABI
+  - NUM_ATENDIMENTO
+  - TIPO_ATENDIMENTO
+  - REGISTRO_OPERADORA
+  - RAZAO_SOCIAL
+  - MODALIDADE_OPERADORA
+  - SITUACAO_OPERADORA
+  - CD_CNES
+  - STATUS_ANALISE_ATENDIMENTO
+  - VALOR_ATENDIMENTO
+  - VALOR_COBRADO
+  - GRU_EMITIDA
+  - NUMERO_GRU
+  - SITUACAO_GRU
+  - VALOR_ORIGINAL_GRU
+  - VALOR_ATUALIZADO_GRU
+  - DATA_EMISSAO_GRU
+  - DATA_VENCIMENTO_GRU
+  - DATA_PAGAMENTO_GRU
+  - DATA_DIVIDA_ATIVA
+  - STATUS_PARCELAMENTO
+  - DATA_ATUALIZACAO_ARQUIVO
+  quantidade_de_arquivos: 25
+  exemplo: ressarcimento_SUS_operadora_planos_2019.csv
