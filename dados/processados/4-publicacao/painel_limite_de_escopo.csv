@@ -1,0 +1,6 @@
+MODALIDADE_OPERADORA,n_total,fracao_do_painel_pct,massa_suficiente,c1_pct,c5_pct,razao,razao_ic_baixo,razao_ic_alto,razao_cortes_globais,limiar_gradiente_minimo,situacao,limite_de_escopo
+Cooperativa Médica,1390,40.79,True,11.87,20.5,1.73,0.93,3.19,2.15,2.0,limite de escopo — efeito abaixo do limiar e intervalo inclui 1,True
+Medicina De Grupo,1186,34.8,True,7.56,43.46,5.75,3.49,14.0,5.66,2.0,critério discrimina,False
+Autogestão,576,16.9,True,0.0,10.43,,,,6.61,2.0,"sinal correto, razão indefinida (C1 = 0%)",False
+Filantropia,211,6.19,False,,,,,,,2.0,massa insuficiente para testar (abaixo do piso por faixa),False
+Seguradora Especializada Em Saúde,45,1.32,False,,,,,,,2.0,massa insuficiente para testar (abaixo do piso por faixa),False

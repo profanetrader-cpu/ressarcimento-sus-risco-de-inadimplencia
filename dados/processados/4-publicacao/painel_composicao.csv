@@ -1,0 +1,31 @@
+faixa_carga,n_operadora_anos,massa_suficiente,carga_mediana,indicador,tipo,descricao,percentual
+C1,682,True,0.000922,divida_ativa,desfecho_principal,Inscrição em dívida ativa — ao menos uma GRU do ano inscrita (ADR-007),6.3
+C1,682,True,0.000922,pago_integralmente,desfecho_secundario,Todas as cobranças do ano com pagamento registrado — leitura otimista,79.33
+C1,682,True,0.000922,parcelamento_deferido,composicao,"Ao menos uma GRU com parcelamento deferido ou quitado — renegociação, não calote",10.7
+C1,682,True,0.000922,parcelamento_solicitado,composicao,Ao menos uma GRU com pedido de parcelamento em qualquer situação (inclui deferidos e quitados),11.58
+C1,682,True,0.000922,pendente,composicao,"Ao menos uma GRU sem pagamento, parcelamento, suspensão nem inscrição",6.3
+C1,682,True,0.000922,suspensao_judicial,composicao,"Ao menos uma GRU suspensa por decisão judicial — entra no numerador da carga, não é insolvência",2.64
+C2,681,True,0.002792,divida_ativa,desfecho_principal,Inscrição em dívida ativa — ao menos uma GRU do ano inscrita (ADR-007),12.04
+C2,681,True,0.002792,pago_integralmente,desfecho_secundario,Todas as cobranças do ano com pagamento registrado — leitura otimista,61.23
+C2,681,True,0.002792,parcelamento_deferido,composicao,"Ao menos uma GRU com parcelamento deferido ou quitado — renegociação, não calote",22.17
+C2,681,True,0.002792,parcelamento_solicitado,composicao,Ao menos uma GRU com pedido de parcelamento em qualquer situação (inclui deferidos e quitados),24.08
+C2,681,True,0.002792,pendente,composicao,"Ao menos uma GRU sem pagamento, parcelamento, suspensão nem inscrição",14.54
+C2,681,True,0.002792,suspensao_judicial,composicao,"Ao menos uma GRU suspensa por decisão judicial — entra no numerador da carga, não é insolvência",6.9
+C3,682,True,0.004957,divida_ativa,desfecho_principal,Inscrição em dívida ativa — ao menos uma GRU do ano inscrita (ADR-007),13.2
+C3,682,True,0.004957,pago_integralmente,desfecho_secundario,Todas as cobranças do ano com pagamento registrado — leitura otimista,55.43
+C3,682,True,0.004957,parcelamento_deferido,composicao,"Ao menos uma GRU com parcelamento deferido ou quitado — renegociação, não calote",27.71
+C3,682,True,0.004957,parcelamento_solicitado,composicao,Ao menos uma GRU com pedido de parcelamento em qualquer situação (inclui deferidos e quitados),30.06
+C3,682,True,0.004957,pendente,composicao,"Ao menos uma GRU sem pagamento, parcelamento, suspensão nem inscrição",12.17
+C3,682,True,0.004957,suspensao_judicial,composicao,"Ao menos uma GRU suspensa por decisão judicial — entra no numerador da carga, não é insolvência",7.77
+C4,681,True,0.00833,divida_ativa,desfecho_principal,Inscrição em dívida ativa — ao menos uma GRU do ano inscrita (ADR-007),22.17
+C4,681,True,0.00833,pago_integralmente,desfecho_secundario,Todas as cobranças do ano com pagamento registrado — leitura otimista,39.94
+C4,681,True,0.00833,parcelamento_deferido,composicao,"Ao menos uma GRU com parcelamento deferido ou quitado — renegociação, não calote",34.95
+C4,681,True,0.00833,parcelamento_solicitado,composicao,Ao menos uma GRU com pedido de parcelamento em qualquer situação (inclui deferidos e quitados),38.18
+C4,681,True,0.00833,pendente,composicao,"Ao menos uma GRU sem pagamento, parcelamento, suspensão nem inscrição",16.74
+C4,681,True,0.00833,suspensao_judicial,composicao,"Ao menos uma GRU suspensa por decisão judicial — entra no numerador da carga, não é insolvência",10.57
+C5,682,True,0.019594,divida_ativa,desfecho_principal,Inscrição em dívida ativa — ao menos uma GRU do ano inscrita (ADR-007),35.92
+C5,682,True,0.019594,pago_integralmente,desfecho_secundario,Todas as cobranças do ano com pagamento registrado — leitura otimista,24.93
+C5,682,True,0.019594,parcelamento_deferido,composicao,"Ao menos uma GRU com parcelamento deferido ou quitado — renegociação, não calote",44.28
+C5,682,True,0.019594,parcelamento_solicitado,composicao,Ao menos uma GRU com pedido de parcelamento em qualquer situação (inclui deferidos e quitados),53.67
+C5,682,True,0.019594,pendente,composicao,"Ao menos uma GRU sem pagamento, parcelamento, suspensão nem inscrição",27.27
+C5,682,True,0.019594,suspensao_judicial,composicao,"Ao menos uma GRU suspensa por decisão judicial — entra no numerador da carga, não é insolvência",8.94
